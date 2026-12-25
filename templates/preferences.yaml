@@ -1,0 +1,21 @@
+search:
+  roles: []
+  level: ""          # intern, new grad, mid, senior
+  locations: []
+  remote: true
+  earliest_start: ""
+  target_companies: []
+  excluded_companies: []
+
+outreach:
+  contact_titles: ["university recruiter", "technical recruiter", "talent acquisition"]
+  emails_per_day: 10       # suggested maximum: 25
+  followup_after_days: 6
+  auto_send: false
+  attach_resume: true
+  daily_credit_cap: 0      # Apollo credits usable without asking
+
+applications:
+  applications_per_day: 10
+  muse_review_before_submit: true
+  excluded_sites: ["linkedin.com", "indeed.com"]

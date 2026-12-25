@@ -1,0 +1,5 @@
+my/
+*.pdf
+*.docx
+.env
+.DS_Store
