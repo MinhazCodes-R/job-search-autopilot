@@ -12,7 +12,7 @@ There is no code to run. The repo is a set of instructions that your agent follo
 ## Start
 
 ```bash
-git clone <this-repo-url> job-search-autopilot
+git clone https://github.com/MinhazCodes-R/job-search-autopilot.git
 ```
 
 Open the folder in your agent (Claude Code, or any agent that can read files and use MCP servers) and say:
